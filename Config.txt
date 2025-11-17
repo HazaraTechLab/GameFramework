@@ -1,0 +1,34 @@
+<Config>
+    <!-- Verden -->
+    <MaxX>10</MaxX>
+    <MaxY>10</MaxY>
+    <Difficulty>Normal</Difficulty>
+
+    <!-- Skabninger -->
+    <Creatures>
+        <Creature>
+            <Name>Hero</Name>
+            <X>1</X>
+            <Y>1</Y>
+            <HP>20</HP>
+            <Weapon>Sword</Weapon>
+            <Target>Goblin</Target> <!-- hvem denne skabning angriber først -->
+        </Creature>
+        <Creature>
+            <Name>Goblin</Name>
+            <X>1</X>
+            <Y>1</Y>
+            <HP>8</HP>
+            <Weapon>Shield</Weapon>
+            <Target>Hero</Target>
+        </Creature>
+        <Creature>
+            <Name>Archer</Name>
+            <X>2</X>
+            <Y>2</Y>
+            <HP>12</HP>
+            <Weapon>Bow</Weapon>
+            <Target>Goblin</Target>
+        </Creature>
+    </Creatures>
+</Config>
